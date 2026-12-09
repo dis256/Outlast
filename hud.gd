@@ -1,7 +1,7 @@
 extends CanvasLayer
 @onready var health_bar: TextureProgressBar = $HealthBar
 @onready var low_health_effect: ColorRect = $"Low health red effect thingy"
-@onready var health_label: Label =$Health
+@onready var health_label: Label = $Health
 var pulse_time: float = 0.0
 
 
